@@ -1,6 +1,7 @@
 @font-face {
-  font-family: 'ABCDiatype';
-  src: url('https://raw.githubusercontent.com/argenizasap/fonts/main/ABCDiatype-Light.woff2') format('woff2');
+  font-family: 'ABC Diatype Light';
+  src: url('https://cdn.jsdelivr.net/gh/argenizasap/fonts@main/ABCDiatype-Light.woff2') format('woff2');
   font-weight: 300;
   font-style: normal;
+  font-display: swap;
 }
